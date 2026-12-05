@@ -9,7 +9,7 @@ require (
 	github.com/PuerkitoBio/goquery v1.12.0
 	github.com/bytedance/sonic v1.15.0
 	github.com/davecgh/go-spew v1.1.1
-	github.com/easychen/serverchan-sdk-golang v1.0.0
+	github.com/easychen/serverchan-sdk-golang v1.2.0
 	github.com/gocolly/colly/v2 v2.3.0
 	github.com/imroc/req/v3 v3.57.0
 	github.com/jackc/pgx/v5 v5.8.0
